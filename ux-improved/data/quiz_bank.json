@@ -1,0 +1,318 @@
+[
+  {
+    "id": "A1",
+    "context": "values = [10, 20]\na = iter(values)\nb = iter(values)",
+    "prompt": "a is values",
+    "kind": "value",
+    "salt": "7d0e294b1cd338f3b7e8a9b37ecb0fd5",
+    "digest": "986b205eb303b2c4e8e3cab2af3fcc888cc887265e516ab021951b018dd869b3",
+    "block": "A",
+    "block_title": "Один список и два итератора",
+    "setup": "values = [10, 20]\na = iter(values)\nb = iter(values)",
+    "history": []
+  },
+  {
+    "id": "A2",
+    "context": "values = [10, 20]\na = iter(values)\nb = iter(values)\na is values",
+    "prompt": "iter(a) is a",
+    "kind": "value",
+    "salt": "58d626fc122fe42cb534ad0128a7a2ee",
+    "digest": "50669b6a0baead5002e9d6f9577c637db328c27f80c8ecf14507aa5178ac05e7",
+    "block": "A",
+    "block_title": "Один список и два итератора",
+    "setup": "values = [10, 20]\na = iter(values)\nb = iter(values)",
+    "history": [
+      {
+        "id": "A1",
+        "prompt": "a is values"
+      }
+    ]
+  },
+  {
+    "id": "A3",
+    "context": "values = [10, 20]\na = iter(values)\nb = iter(values)\na is values\niter(a) is a",
+    "prompt": "next(values)",
+    "kind": "error",
+    "salt": "b436c55efaa9e25684f8b5371657c4a6",
+    "digest": "b8ef14c65c7f6d2cd150b59e7ce01ae8a15049c1fb1c0cac50c0b3acf40e21f8",
+    "block": "A",
+    "block_title": "Один список и два итератора",
+    "setup": "values = [10, 20]\na = iter(values)\nb = iter(values)",
+    "history": [
+      {
+        "id": "A1",
+        "prompt": "a is values"
+      },
+      {
+        "id": "A2",
+        "prompt": "iter(a) is a"
+      }
+    ]
+  },
+  {
+    "id": "A4",
+    "context": "values = [10, 20]\na = iter(values)\nb = iter(values)\na is values\niter(a) is a\nnext(values)",
+    "prompt": "next(a)",
+    "kind": "value",
+    "salt": "40cb8b314949d9b72653d8f23ff34088",
+    "digest": "782058eb8681c852cb485703f31d3b079fa96c77821beedfd2ec51c470b1e2c1",
+    "block": "A",
+    "block_title": "Один список и два итератора",
+    "setup": "values = [10, 20]\na = iter(values)\nb = iter(values)",
+    "history": [
+      {
+        "id": "A1",
+        "prompt": "a is values"
+      },
+      {
+        "id": "A2",
+        "prompt": "iter(a) is a"
+      },
+      {
+        "id": "A3",
+        "prompt": "next(values)"
+      }
+    ]
+  },
+  {
+    "id": "A5",
+    "context": "values = [10, 20]\na = iter(values)\nb = iter(values)\na is values\niter(a) is a\nnext(values)\nnext(a)",
+    "prompt": "next(a)",
+    "kind": "value",
+    "salt": "98882bdd01c35f9a61903285d97e4675",
+    "digest": "81fd5a110928eacc6afe8f1530a074056e5f71e32b21d8f1142dadff71205c94",
+    "block": "A",
+    "block_title": "Один список и два итератора",
+    "setup": "values = [10, 20]\na = iter(values)\nb = iter(values)",
+    "history": [
+      {
+        "id": "A1",
+        "prompt": "a is values"
+      },
+      {
+        "id": "A2",
+        "prompt": "iter(a) is a"
+      },
+      {
+        "id": "A3",
+        "prompt": "next(values)"
+      },
+      {
+        "id": "A4",
+        "prompt": "next(a)"
+      }
+    ]
+  },
+  {
+    "id": "A6",
+    "context": "values = [10, 20]\na = iter(values)\nb = iter(values)\na is values\niter(a) is a\nnext(values)\nnext(a)\nnext(a)",
+    "prompt": "next(b)",
+    "kind": "value",
+    "salt": "28d0a11eab6bc16e28946c9db2eed2c9",
+    "digest": "8ba768ef767249f770c5a5ecb891e82bbc0f71f922ed0d9fe1487b87bf1418f9",
+    "block": "A",
+    "block_title": "Один список и два итератора",
+    "setup": "values = [10, 20]\na = iter(values)\nb = iter(values)",
+    "history": [
+      {
+        "id": "A1",
+        "prompt": "a is values"
+      },
+      {
+        "id": "A2",
+        "prompt": "iter(a) is a"
+      },
+      {
+        "id": "A3",
+        "prompt": "next(values)"
+      },
+      {
+        "id": "A4",
+        "prompt": "next(a)"
+      },
+      {
+        "id": "A5",
+        "prompt": "next(a)"
+      }
+    ]
+  },
+  {
+    "id": "A7",
+    "context": "values = [10, 20]\na = iter(values)\nb = iter(values)\na is values\niter(a) is a\nnext(values)\nnext(a)\nnext(a)\nnext(b)",
+    "prompt": "next(a)",
+    "kind": "error",
+    "salt": "3d6bc9bc3f0515e33446962670a49850",
+    "digest": "4ab3408d49ed1ce7998f199192e97c82b2caad911df288e60b5d3b3ca69e25c7",
+    "block": "A",
+    "block_title": "Один список и два итератора",
+    "setup": "values = [10, 20]\na = iter(values)\nb = iter(values)",
+    "history": [
+      {
+        "id": "A1",
+        "prompt": "a is values"
+      },
+      {
+        "id": "A2",
+        "prompt": "iter(a) is a"
+      },
+      {
+        "id": "A3",
+        "prompt": "next(values)"
+      },
+      {
+        "id": "A4",
+        "prompt": "next(a)"
+      },
+      {
+        "id": "A5",
+        "prompt": "next(a)"
+      },
+      {
+        "id": "A6",
+        "prompt": "next(b)"
+      }
+    ]
+  },
+  {
+    "id": "B1",
+    "context": "it = iter([1, 2, 3])",
+    "prompt": "next(it)",
+    "kind": "value",
+    "salt": "9e73c29cefb13724f076ae950f66bb86",
+    "digest": "47a9686c7c617ec33665544ad2d8e35d0156efa3bba715dc7aab728e11e51e8a",
+    "block": "B",
+    "block_title": "Остаток итератора",
+    "setup": "it = iter([1, 2, 3])",
+    "history": []
+  },
+  {
+    "id": "B2",
+    "context": "it = iter([1, 2, 3])\nnext(it)",
+    "prompt": "list(it)",
+    "kind": "value",
+    "salt": "271a1f746345cc29cfa68b63f0a647fc",
+    "digest": "0730993978421fb28c23685c1c521982a8cc3e1e84c14927172286d7b8a82487",
+    "block": "B",
+    "block_title": "Остаток итератора",
+    "setup": "it = iter([1, 2, 3])",
+    "history": [
+      {
+        "id": "B1",
+        "prompt": "next(it)"
+      }
+    ]
+  },
+  {
+    "id": "B3",
+    "context": "it = iter([1, 2, 3])\nnext(it)\nlist(it)",
+    "prompt": "list(it)",
+    "kind": "value",
+    "salt": "ccc7753a4201f702b428bf7111f0d782",
+    "digest": "aeb2c36db17644565bc3306e83abc7f4ed9dea5cd13912980c21bfcff6cfa44b",
+    "block": "B",
+    "block_title": "Остаток итератора",
+    "setup": "it = iter([1, 2, 3])",
+    "history": [
+      {
+        "id": "B1",
+        "prompt": "next(it)"
+      },
+      {
+        "id": "B2",
+        "prompt": "list(it)"
+      }
+    ]
+  },
+  {
+    "id": "C1",
+    "context": "def source():\n    print(\"старт\")\n    yield 7",
+    "prompt": "g = source()  # что будет напечатано?",
+    "kind": "silent",
+    "salt": "b4299c64a24daabe3c45a8ba106dcf7e",
+    "digest": "086ec31c6ed37ed1839dc837ee1bbe1025c91961ab2def3e87cee8fe466d179b",
+    "block": "C",
+    "block_title": "Ленивость генератора",
+    "setup": "def source():\n    print(\"старт\")\n    yield 7",
+    "history": []
+  },
+  {
+    "id": "C2",
+    "context": "def source():\n    print(\"старт\")\n    yield 7\ng = source()",
+    "prompt": "next(g)  # вводите текст и значение отдельными строками",
+    "kind": "output",
+    "salt": "7b2b821cdb1fb2233b76c14b1f022fed",
+    "digest": "10f01ae56b05556933ac925661cccc4a4e965210bce5f125f1c620020665b5a1",
+    "block": "C",
+    "block_title": "Ленивость генератора",
+    "setup": "def source():\n    print(\"старт\")\n    yield 7",
+    "history": [
+      {
+        "id": "C1",
+        "prompt": "g = source()"
+      }
+    ],
+    "output_lines": 2
+  },
+  {
+    "id": "C3",
+    "context": "def source():\n    print(\"старт\")\n    yield 7\ng = source()\nnext(g)",
+    "prompt": "next(g)",
+    "kind": "error",
+    "salt": "a07fb01c8ae09da72b4b8ced8e256824",
+    "digest": "084549daf516dd255be021080d31543bfb2ace9bd70ed2f2d768740d4ac8afd8",
+    "block": "C",
+    "block_title": "Ленивость генератора",
+    "setup": "def source():\n    print(\"старт\")\n    yield 7",
+    "history": [
+      {
+        "id": "C1",
+        "prompt": "g = source()"
+      },
+      {
+        "id": "C2",
+        "prompt": "next(g)"
+      }
+    ]
+  },
+  {
+    "id": "D1",
+    "context": "",
+    "prompt": "[sum([2, 4, 8][i:i+2]) / 2 for i in range(2)]",
+    "kind": "value",
+    "salt": "6d99671b96a858ba02fbd8c9157662f1",
+    "digest": "78cbed93645d20163b3813120f00a0b9bff14e71c7a476d599cabba1f8e60a94",
+    "block": "D",
+    "block_title": "Средние соседних значений",
+    "setup": "",
+    "history": []
+  },
+  {
+    "id": "E1",
+    "context": "items = [1, 2]\nsnapshot = tuple(items)\nitems.append(3)",
+    "prompt": "snapshot",
+    "kind": "value",
+    "salt": "ee0ec75540fb606d3b20693166ceaeab",
+    "digest": "8a945374ecb6544019f676a8f2051ff6e686ee83f4a18745fdb92f6b70383d3c",
+    "block": "E",
+    "block_title": "Снимок контейнера",
+    "setup": "items = [1, 2]\nsnapshot = tuple(items)\nitems.append(3)",
+    "history": []
+  },
+  {
+    "id": "E2",
+    "context": "items = [1, 2]\nsnapshot = tuple(items)\nitems.append(3)\nsnapshot",
+    "prompt": "items",
+    "kind": "value",
+    "salt": "da15b4c29ebdd04bf0ee443695d55358",
+    "digest": "505b92ed7b15c4e31ac9d418636856e88c4e0815116b9b1c525ec10042f13189",
+    "block": "E",
+    "block_title": "Снимок контейнера",
+    "setup": "items = [1, 2]\nsnapshot = tuple(items)\nitems.append(3)",
+    "history": [
+      {
+        "id": "E1",
+        "prompt": "snapshot"
+      }
+    ]
+  }
+]

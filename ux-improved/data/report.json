@@ -1,0 +1,93 @@
+{
+  "lab_id": "lab_04",
+  "title": "Отчёт по лабораторной № 4",
+  "utc_offset_hours": 3,
+  "student_file": "results/student.json",
+  "assessment_target": "labtools.grade:collect_results",
+  "solution_files": [
+    "tasks/task_1.py",
+    "tasks/task_2.py",
+    "tasks/task_3.py",
+    "tasks/task_4.py",
+    "tasks/task_5.py",
+    "tasks/extensions.py",
+    "tasks/experiments.py",
+    "tasks/journal_extensions.py",
+    "tasks/demo.py"
+  ],
+  "verification_files": [
+    ".gitattributes",
+    ".gitignore",
+    "lab.py",
+    "labtools/__init__.py",
+    "labtools/paths.py",
+    "tasks/__init__.py",
+    "labtools/assessment.py",
+    "labtools/grade.py",
+    "labtools/check.py",
+    "labtools/quiz.py",
+    "data/quiz_bank.json",
+    "labtools/report.py",
+    "labtools/submission.py",
+    "labtools/report_evidence.py"
+  ],
+  "optional_files": [
+    "results/quiz.json",
+    "results/student.json"
+  ],
+  "test_patterns": [
+    "tests/*.py"
+  ],
+  "evidence": [
+    {
+      "title": "Состояния итераторов",
+      "target": "labtools.report_evidence:iterator_trace"
+    },
+    {
+      "title": "Ленивый конвейер и пакеты",
+      "target": "labtools.report_evidence:pipeline_trace"
+    },
+    {
+      "title": "Модель сдачи работ",
+      "target": "labtools.report_evidence:model_trace"
+    },
+    {
+      "title": "Поиск найденного числа",
+      "target": "tasks.experiments:membership_experiment",
+      "args": [
+        0,
+        100000,
+        3,
+        99999
+      ]
+    },
+    {
+      "title": "Поиск отсутствующего числа",
+      "target": "tasks.experiments:membership_experiment",
+      "args": [
+        0,
+        100000,
+        3,
+        99998
+      ]
+    },
+    {
+      "title": "Память: 100 000 значений",
+      "target": "tasks.experiments:memory_experiment",
+      "args": [
+        100000,
+        10
+      ]
+    },
+    {
+      "title": "Журнал, новый вид события и представления",
+      "target": "labtools.report_evidence:journal_trace"
+    }
+  ],
+  "diagram": "classDiagram\n    Course o-- Student : students\n    Student o-- Submission : submissions\n    CourseEvent <|-- SubmissionEvent\n    CourseEvent <|-- AttendanceEvent\n    CourseEvent <|-- CommentEvent\n    CourseEvent <|-- DeadlineEvent\n    CourseJournal o-- CourseEvent : events\n    ScoreView --> CourseJournal\n    FilteredJournalView --> CourseJournal",
+  "artifact_patterns": [
+    "lab.py",
+    "labtools/*.py",
+    "tasks/*.py"
+  ]
+}

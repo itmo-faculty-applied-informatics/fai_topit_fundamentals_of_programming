@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "created_at_utc": "2026-10-29T20:31:39.073444+00:00",
+  "lab_id": "lab_04",
+  "algorithm": "sha256",
+  "solutions_hash": "2f73b72b804e050c6bedf2cca5e7c86880d7e67d68caef1bddd034fbd1a75c43",
+  "files": {
+    ".gitattributes": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da",
+    ".gitignore": "e116e4f205c8520c337e76fd74f2f98a1c9a5d97148f7dd8d98ff7cc666ad5a4",
+    "data/quiz_bank.json": "3cca23c01d241d1a3b441571f176c57b1527b3b9174a5051d9e7d3dbe94a2464",
+    "data/report.json": "463d2732258cf463da779a60a362c5fe152e8473d268691b7e61566b74d43508",
+    "lab.py": "35c526aca11331a95905c5fefc98e22c2ac944426b8b9257e2036573b42a3c48",
+    "labtools/__init__.py": "a50e338abd7417dca5fc6488332ff109550a76775de0718de8bbaf40d58d9b6f",
+    "labtools/assessment.py": "c7ef94519c5f42ce8e179e1805cec207738ae2f3e2d1a25f9b109a1b21deb13e",
+    "labtools/check.py": "900b1d576425a787fad8962466319f88303d790501a853e383c598becf70d21c",
+    "labtools/grade.py": "662f2b097f94c3a098cfadbb043b5c044b2ff33918f92dfff7c216a6ea5b6a68",
+    "labtools/paths.py": "75a4b7a6a01a1ea6ccb95abd8f776e9f25f228a0293fa3c224622162a6acf0bf",
+    "labtools/quiz.py": "bf86675eed22d190111b81fac677a47ed1915464a03349edf44e66e8a9e4459b",
+    "labtools/report.py": "62b1d1c3b3d68b6847838907aa909ed9c4de8e85ad5791297c59f06bd916559c",
+    "labtools/report_evidence.py": "57d2051e76080102d22d8b06391bbe219c6f7f98c7d6dda10d01d2878c1cf4cd",
+    "labtools/submission.py": "3ee84d962e02a65a36447d1ba8680071c858a6f03520a90d17d5f19e602ab63d",
+    "results/REPORT.md": "5f1b63e7bb5985e928e6970799f2a50dc2511002023c22f4fa5ff34b53bac9ef",
+    "results/quiz.json": "67ee6e0e381fd0d2fb51eb8d4cdd0b6e384dae0eaf8d785959aef1158a0a37ec",
+    "results/student.json": "ecc12a200a17b7a9daa899371d8f0c02fae608b11105d7ba647c4ca44d30d6a3",
+    "tasks/__init__.py": "f42f811fc88f58d446ee6c23b4b602661e548d2937b713c0870c29d9a7a2b8a4",
+    "tasks/demo.py": "955558d9c395763fcb732fa415f36361165ed521f0678e6197fae3f490363c3e",
+    "tasks/experiments.py": "a1bb41ef3be7ea317144b3e55b5dd9a2ee3ab05bacfb0628887c7fae9a3f8132",
+    "tasks/extensions.py": "ea12f43ee14978ea19ccc1e1c4ebd3dc5d27730c987e04d508e6eb07d2be13d8",
+    "tasks/journal_extensions.py": "8592d26e5f400f49184f61c3d8a42209b0104b4993c1bc8261b16e56c842a783",
+    "tasks/task_1.py": "308a802645e7baaf8a0d9ae2052d90d2d7dacd3704e63949b38e8b43abd57161",
+    "tasks/task_2.py": "c64fd5b24deec04e6a18b6d525f82b2d7d2b3321a61509a0110fb1c15681a4b6",
+    "tasks/task_3.py": "ae01c2f7e0b65c29e9d18d45ecd9841ecc38b89b4c980991db07cd9614a726ac",
+    "tasks/task_4.py": "bc42286d5bc67b26dca9fa8fe673412c27ba7ba8d738f6b2fb9dec82479e206b",
+    "tasks/task_5.py": "568c57ae83ee2376f7681f8c770399f146ab8a3d0ca352d26aa282ffddb1289c",
+    "tests/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tests/test_extensions.py": "145c78e30760e3ee1d2ae83af6351031ff0640f104020e94616b664098dd851f",
+    "tests/test_lab.py": "d32d719e2b2cd10a3261b4addec2ebd7b3aded4c56cf7ef522f31a9569222e12",
+    "tests/test_layout.py": "8cad093c02c99a8afc7a6508d32ee272885e8a301393c657be3f9c2ba6b6757d",
+    "tests/test_quiz_context.py": "d78445da7888ab3c5c469630f47acc6cf8bf6692e75e1a0eff6c706468d2c130",
+    "tests/test_simple_input.py": "64d49e8e4422a7fcbfa6c85cc85113105ed0a2d86c793b7a521fb3b93ac242da",
+    "tests/test_submission.py": "233b6d1aefb835d1f4e9b5a1d28ca91978af5e3f9892c03fdb24807923c52711",
+    "tests/test_tools.py": "22c075b5ef5678f02aa860747e0fd479861dd4c02a702ec0c2f59ae9bf78dfce"
+  },
+  "assessment": {
+    "groups": {
+      "q1": {
+        "passed": 4,
+        "total": 4,
+        "points": 0.5,
+        "problem": "",
+        "maximum": 0.5
+      },
+      "q2": {
+        "passed": 5,
+        "total": 5,
+        "points": 1.0,
+        "problem": "",
+        "maximum": 1
+      },
+      "q3": {
+        "passed": 6,
+        "total": 6,
+        "points": 1.5,
+        "problem": "",
+        "maximum": 1.5
+      },
+      "q4": {
+        "passed": 6,
+        "total": 6,
+        "points": 2.0,
+        "problem": "",
+        "maximum": 2
+      },
+      "q5": {
+        "passed": 5,
+        "total": 5,
+        "points": 1.5,
+        "problem": "",
+        "maximum": 1.5
+      },
+      "q6": {
+        "passed": 8,
+        "total": 8,
+        "points": 1.0,
+        "problem": "",
+        "maximum": 1
+      },
+      "q7": {
+        "passed": 4,
+        "total": 4,
+        "points": 1.0,
+        "problem": "",
+        "maximum": 1
+      },
+      "q8": {
+        "passed": 4,
+        "total": 4,
+        "points": 1.0,
+        "problem": "",
+        "maximum": 1
+      },
+      "q9": {
+        "passed": 4,
+        "total": 4,
+        "points": 1.5,
+        "problem": "",
+        "maximum": 1.5
+      }
+    },
+    "quiz_correct": 4,
+    "quiz_total": 16,
+    "quiz_points": 0.25,
+    "quiz_present": true,
+    "quiz_completed": false,
+    "total": 11.25,
+    "maximum": 12,
+    "mark": 5
+  },
+  "inventory": {
+    "patterns": [
+      "lab.py",
+      "labtools/*.py",
+      "tasks/*.py",
+      "tests/*.py"
+    ],
+    "paths": [
+      "lab.py",
+      "labtools/__init__.py",
+      "labtools/assessment.py",
+      "labtools/check.py",
+      "labtools/grade.py",
+      "labtools/paths.py",
+      "labtools/quiz.py",
+      "labtools/report.py",
+      "labtools/report_evidence.py",
+      "labtools/submission.py",
+      "tasks/__init__.py",
+      "tasks/demo.py",
+      "tasks/experiments.py",
+      "tasks/extensions.py",
+      "tasks/journal_extensions.py",
+      "tasks/task_1.py",
+      "tasks/task_2.py",
+      "tasks/task_3.py",
+      "tasks/task_4.py",
+      "tasks/task_5.py",
+      "tests/__init__.py",
+      "tests/test_extensions.py",
+      "tests/test_lab.py",
+      "tests/test_layout.py",
+      "tests/test_quiz_context.py",
+      "tests/test_simple_input.py",
+      "tests/test_submission.py",
+      "tests/test_tools.py"
+    ]
+  },
+  "receipt_hash": "214a1ed6acbf92c1189f83caae9fa97ab0659c9a673348a05355bc4247a56315"
+}
