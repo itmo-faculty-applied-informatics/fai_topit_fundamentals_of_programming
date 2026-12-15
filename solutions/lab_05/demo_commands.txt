@@ -1,0 +1,40 @@
+student add s001 "Анна Смирнова" P3120
+student add s001 "Дубликат" P3120
+lab add lab_01 "Базовые типы" 100 2026-10-15 python,types "Объекты Python"
+lab add lab_02 "Итераторы" 50 2026-12-15 python,iterators
+submit s001 lab_01 60 "Первая попытка"
+submit s001 lab_01 87.5 "Вторая попытка"
+submission reject s001 lab_01 1 "Не пройдены проверки"
+submission accept s001 lab_01 2
+submit s001 lab_02 51
+student list group
+student show s001
+student search СМИР
+lab list
+lab show lab_01
+lab search ОБЪЕКТЫ
+history s001
+report student s001
+import students data/students.csv
+import submissions data/submissions.csv
+submission accept s002 lab_01 1
+submission accept s003 lab_01 1
+report group
+report lab lab_01
+report missing
+top 2
+snapshot create
+student deactivate s001
+submit s001 lab_01 80
+undo
+student deactivate s001
+snapshot restore
+student show s001
+student activate s001
+memory
+memory profile
+export json exports/report.json
+export csv exports/report.csv
+unknown
+save
+exit

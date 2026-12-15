@@ -1,0 +1,5 @@
+CourseTracker 1.0
+Введите help для просмотра команд.
+course-tracker> Student(student_id='s001', full_name='Анна Смирнова', group='P3120', registered_at=datetime.date(2026, 12, 9), active=True)
+course-tracker> Данные сохранены.
+Работа завершена.

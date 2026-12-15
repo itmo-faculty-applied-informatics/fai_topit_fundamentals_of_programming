@@ -1,0 +1,52 @@
+CourseTracker 1.0
+Введите help для просмотра команд.
+course-tracker> Студент s001 добавлен.
+course-tracker> Ошибка: Студент уже существует
+course-tracker> Лабораторная работа lab_01 добавлена.
+course-tracker> Лабораторная работа lab_02 добавлена.
+course-tracker> Сохранена попытка № 1.
+course-tracker> Сохранена попытка № 2.
+course-tracker> Попытка отклонена.
+course-tracker> Попытка принята.
+course-tracker> Ошибка: Балл выше максимума 50.0
+course-tracker> Student(student_id='s001', full_name='Анна Смирнова', group='P3120', registered_at=datetime.date(2026, 12, 9), active=True)
+course-tracker> Student(student_id='s001', full_name='Анна Смирнова', group='P3120', registered_at=datetime.date(2026, 12, 9), active=True)
+course-tracker> Student(student_id='s001', full_name='Анна Смирнова', group='P3120', registered_at=datetime.date(2026, 12, 9), active=True)
+course-tracker> Laboratory(laboratory_id='lab_01', title='Базовые типы', max_score=100.0, deadline=datetime.date(2026, 10, 15), tags={'types', 'python'}, description='Объекты Python')
+Laboratory(laboratory_id='lab_02', title='Итераторы', max_score=50.0, deadline=datetime.date(2026, 12, 15), tags={'iterators', 'python'}, description='')
+course-tracker> Laboratory(laboratory_id='lab_01', title='Базовые типы', max_score=100.0, deadline=datetime.date(2026, 10, 15), tags={'types', 'python'}, description='Объекты Python')
+course-tracker> Laboratory(laboratory_id='lab_01', title='Базовые типы', max_score=100.0, deadline=datetime.date(2026, 10, 15), tags={'types', 'python'}, description='Объекты Python')
+course-tracker> Submission(student_id='s001', laboratory_id='lab_01', attempt=1, score=60.0, submitted_at=datetime.datetime(2026, 12, 9, 0, 11, 26, 883155), comment='Не пройдены проверки', status='rejected')
+Submission(student_id='s001', laboratory_id='lab_01', attempt=2, score=87.5, submitted_at=datetime.datetime(2026, 12, 9, 0, 11, 26, 884393), comment='Вторая попытка', status='accepted')
+course-tracker> {"id": "s001", "name": "Анна Смирнова", "group": "P3120", "attempts": 2, "best": 87.5, "best_max": 100.0, "average": 73.75, "completed": 1, "total_labs": 2, "missing": ["lab_02"], "rating": 43.75}
+course-tracker> Принято: 2, отклонено: 2
+Строка 4: Студент уже существует
+Строка 5: Некорректный ID студента
+course-tracker> Принято: 2, отклонено: 1
+Строка 4: Балл выше максимума 100.0
+course-tracker> Попытка принята.
+course-tracker> Попытка принята.
+course-tracker> {"group": "P3120", "students": 2, "attempts": 3, "average_rating": 40.625, "completed": 2}
+{"group": "P3121", "students": 1, "attempts": 1, "average_rating": 45.0, "completed": 1}
+course-tracker> {"lab": "Базовые типы", "attempts": 4, "best": 90.0, "average": 78.125, "accepted_students": 3, "distribution": {"0–24%": 0, "25–49%": 0, "50–74%": 1, "75–100%": 3}}
+course-tracker> {"id": "s001", "missing": ["lab_02"]}
+{"id": "s002", "missing": ["lab_02"]}
+{"id": "s003", "missing": ["lab_02"]}
+course-tracker> {"id": "s003", "name": "Ольга Соколова", "group": "P3121", "attempts": 1, "best": 90.0, "best_max": 100.0, "average": 90.0, "completed": 1, "total_labs": 2, "missing": ["lab_02"], "rating": 45.0}
+{"id": "s001", "name": "Анна Смирнова", "group": "P3120", "attempts": 2, "best": 87.5, "best_max": 100.0, "average": 73.75, "completed": 1, "total_labs": 2, "missing": ["lab_02"], "rating": 43.75}
+course-tracker> Снимок создан.
+course-tracker> Статус изменен.
+course-tracker> Ошибка: Студент деактивирован
+course-tracker> Последнее изменение отменено.
+course-tracker> Статус изменен.
+course-tracker> Снимок восстановлен.
+course-tracker> Student(student_id='s001', full_name='Анна Смирнова', group='P3120', registered_at=datetime.date(2026, 12, 9), active=True)
+course-tracker> Статус изменен.
+course-tracker> {"students": 3, "labs": 2, "submissions": 4, "outer_bytes": {"students": 184, "labs": 184, "submissions": 88}, "current_bytes": 135147, "peak_bytes": 165246}
+course-tracker> {"generator": {"sum": 126250.0, "extra_peak_bytes": 2112}, "list": {"sum": 126250.0, "extra_peak_bytes": 1824480}, "repetitions": 1000}
+course-tracker> JSON экспортирован.
+course-tracker> CSV экспортирован.
+course-tracker> Ошибка: Неизвестная команда или неверные аргументы. Введите help.
+course-tracker> Данные сохранены.
+course-tracker> Данные сохранены.
+Работа завершена.
